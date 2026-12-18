@@ -98,3 +98,13 @@ def test_api_keys_never_written(tmp_path):
 def test_estimates_sorted_after_confirmed(tmp_path):
     latest = run(TODAY, CFG, tp_fetch, Serp(fail={"HKG"}), str(tmp_path), NOW)
     assert latest["routes"][-1]["code"] == "HKG" and latest["routes"][-1]["estimated"]
+
+
+def test_trend_sorted_by_date(tmp_path):
+    from core.storage import append_history
+    rows = [{"run_date": (TODAY - timedelta(days=i)).isoformat(), "route": "FUK", "depart": "x", "return": "y",
+             "total_krw": 900000 + i, "stops": 0} for i in range(1, 6)]
+    append_history(str(tmp_path / "history.csv"), rows)
+    latest = run(TODAY, CFG, tp_fetch, Serp(), str(tmp_path), NOW)
+    dates = [t["date"] for t in routes(latest)["FUK"]["trend"]]
+    assert dates == sorted(dates) and dates[-1] == TODAY.isoformat()

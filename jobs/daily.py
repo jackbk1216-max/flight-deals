@@ -24,8 +24,9 @@ def fallback_url(origin: str, dest: str, depart: str, ret: str) -> str:
 
 def _trend(history: list[dict], code: str, today: date, days: int) -> list[dict]:
     start = today - timedelta(days=days)
-    return [{"date": r["run_date"], "total_krw": int(r["total_krw"])} for r in history
+    rows = [{"date": r["run_date"], "total_krw": int(r["total_krw"])} for r in history
             if r["route"] == code and int(r["stops"]) == 0 and date.fromisoformat(r["run_date"]) > start]
+    return sorted(rows, key=lambda t: t["date"])
 
 
 def run(today: date, cfg: Config, tp_fetch, serp_search, data_dir: str, now: datetime) -> dict:
