@@ -49,3 +49,15 @@ class Candidate:
     pair: DatePair
     tp_price_per_adult: int | None
     source: str  # "tp" | "rotation"
+
+
+@dataclass(frozen=True)
+class Quote:
+    route_code: str
+    pair: DatePair
+    total_krw: int
+    stops: int
+    airline: str
+    depart_time: str
+    arrive_time: str
+    booking_url: str

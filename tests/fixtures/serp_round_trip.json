@@ -1,0 +1,21 @@
+{"search_metadata": {"status": "Success", "google_flights_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=FIXTURE"},
+ "search_parameters": {"engine": "google_flights", "adults": 2, "children": 2, "currency": "KRW"},
+ "best_flights": [
+  {"flights": [{"departure_airport": {"name": "Incheon", "id": "ICN", "time": "2027-01-07 08:00"},
+                "arrival_airport": {"name": "Fukuoka", "id": "FUK", "time": "2027-01-07 09:30"},
+                "airline": "제주항공", "flight_number": "7C 1401"}],
+   "total_duration": 90, "price": 842000, "type": "Round trip"},
+  {"flights": [{"departure_airport": {"id": "ICN", "time": "2027-01-07 07:00"}, "arrival_airport": {"id": "PUS", "time": "2027-01-07 08:00"}, "airline": "에어부산"},
+               {"departure_airport": {"id": "PUS", "time": "2027-01-07 10:00"}, "arrival_airport": {"id": "FUK", "time": "2027-01-07 11:00"}, "airline": "에어부산"}],
+   "layovers": [{"id": "PUS", "duration": 120}], "price": 790000, "type": "Round trip"}
+ ],
+ "other_flights": [
+  {"flights": [{"departure_airport": {"id": "ICN", "time": "2027-01-07 12:00"}, "arrival_airport": {"id": "FUK", "time": "2027-01-07 13:30"}, "airline": "대한항공"}],
+   "price": 1210000, "type": "Round trip"},
+  {"flights": [{"departure_airport": {"id": "ICN", "time": "2027-01-07 06:00"}, "arrival_airport": {"id": "PVG", "time": "2027-01-07 07:00"}, "airline": "X"},
+               {"departure_airport": {"id": "PVG", "time": "2027-01-07 09:00"}, "arrival_airport": {"id": "NGO", "time": "2027-01-07 12:00"}, "airline": "X"},
+               {"departure_airport": {"id": "NGO", "time": "2027-01-07 14:00"}, "arrival_airport": {"id": "FUK", "time": "2027-01-07 15:00"}, "airline": "X"}],
+   "layovers": [{"id": "PVG"}, {"id": "NGO"}], "price": 500000, "type": "Round trip"},
+  {"flights": [{"departure_airport": {"id": "ICN", "time": "2027-01-07 15:00"}, "arrival_airport": {"id": "FUK", "time": "2027-01-07 16:30"}, "airline": "티웨이"}],
+   "type": "Round trip"}
+ ]}
