@@ -109,10 +109,12 @@ def main() -> None:
     from core.serpapi import search_round_trip
     from core.travelpayouts import fetch_month_prices
 
-    tp_token, serp_key = os.environ["TP_TOKEN"], os.environ["SERPAPI_KEY"]
+    tp_token, serp_key = os.environ.get("TP_TOKEN", "").strip(), os.environ["SERPAPI_KEY"]
     now = datetime.now(KST)
+    if not tp_token:
+        print("[TP] TP_TOKEN 없음 — 날짜 순번 방식으로만 진행", file=sys.stderr)
     run(now.date(), load_config(),
-        lambda r, o, m: fetch_month_prices(r, o, m, tp_token),
+        (lambda r, o, m: fetch_month_prices(r, o, m, tp_token)) if tp_token else (lambda r, o, m: []),
         lambda r, o, p: search_round_trip(r, o, p, serp_key),
         "data", now)
 
