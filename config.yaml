@@ -1,0 +1,19 @@
+origin: ICN
+routes:
+  - {code: OKA, name_ko: 오키나와, tp_destination: OKA, serp_arrival: OKA}
+  - {code: FUK, name_ko: 후쿠오카, tp_destination: FUK, serp_arrival: FUK}
+  - {code: TYO, name_ko: 도쿄, tp_destination: TYO, serp_arrival: "NRT,HND"}
+  - {code: OSA, name_ko: 오사카, tp_destination: KIX, serp_arrival: KIX}
+  - {code: HKG, name_ko: 홍콩, tp_destination: HKG, serp_arrival: HKG}
+  - {code: GUM, name_ko: 괌, tp_destination: GUM, serp_arrival: GUM}
+weekday_pairs: [[3, 6], [5, 1]]   # 월=0: 목→일, 토→화
+min_days_ahead: 3
+max_days_ahead: 180
+deal_threshold: 0.15
+deal_min_history: 7
+history_window_days: 30
+auto_monthly_cap: 200
+auto_daily_max: 6
+manual_monthly_cap: 50
+manual_warn_at: 40
+stale_hours: 36
