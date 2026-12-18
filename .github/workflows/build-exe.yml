@@ -24,7 +24,10 @@ jobs:
         with:
           name: FlightDeals
           path: dist/FlightDeals.exe
-      - if: startsWith(github.ref, 'refs/tags/')
-        uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('v0.1.{0}', github.run_number) }}
+          name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('v0.1.{0}', github.run_number) }}
+          target_commitish: ${{ github.sha }}
+          body: "FlightDeals.exe를 받아 더블클릭하세요. 'PC 보호' 창이 뜨면 추가 정보 → 실행."
           files: dist/FlightDeals.exe
