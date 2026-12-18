@@ -41,3 +41,11 @@ class TPPrice:
     pair: DatePair
     price_per_adult: int
     transfers: int
+
+
+@dataclass(frozen=True)
+class Candidate:
+    route_code: str
+    pair: DatePair
+    tp_price_per_adult: int | None
+    source: str  # "tp" | "rotation"
