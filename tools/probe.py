@@ -1,23 +1,21 @@
-"""임시 시험: 깃허브 서버에서 구글 항공권 조회가 되는지, 가격이 총액인지 확인."""
-from fast_flights import FlightQuery, Passengers, create_query, get_flights
+"""임시 시험: 구글이 무엇을 돌려주는지 확인."""
+import re
+from fast_flights import FlightQuery, Passengers, create_query, fetch_flights_html
+from fast_flights.parser import parse
 
-
-def run(adults, children, to="FUK"):
+for lang, cur, pax in [("", "", (1, 0)), ("en-US", "USD", (1, 0)), ("ko", "KRW", (2, 2))]:
     q = create_query(
-        flights=[FlightQuery(date="2027-01-07", from_airport="ICN", to_airport=to),
-                 FlightQuery(date="2027-01-10", from_airport=to, to_airport="ICN")],
-        trip="round-trip", passengers=Passengers(adults=adults, children=children),
-        language="ko", currency="KRW")
-    res = get_flights(q)
-    print(f"--- {to} adults={adults} children={children}: {len(res)} results")
-    print("url:", q.url())
-    for f in sorted(res, key=lambda f: f.price)[:5]:
-        print(f.price, f.airlines, len(f.flights) - 1, "stops",
-              [(s.from_airport.code, s.to_airport.code, s.departure.time) for s in f.flights])
-
-
-for a, c, to in [(1, 0, "FUK"), (2, 2, "FUK"), (2, 2, "TYO"), (2, 2, "NRT")]:
+        flights=[FlightQuery(date="2027-01-07", from_airport="ICN", to_airport="FUK"),
+                 FlightQuery(date="2027-01-10", from_airport="FUK", to_airport="ICN")],
+        trip="round-trip", passengers=Passengers(adults=pax[0], children=pax[1]),
+        language=lang, currency=cur)
+    html = fetch_flights_html(q)
+    title = re.search(r"<title>(.*?)</title>", html, re.S)
+    print(f"=== lang={lang!r} cur={cur!r} pax={pax} len={len(html)} title={title.group(1)[:80] if title else None}")
+    print("has ds:1:", "ds:1" in html, "| consent:", "consent" in html.lower(), "| captcha:", "captcha" in html.lower())
     try:
-        run(a, c, to)
+        res = parse(html)
+        print("parsed", len(res), [(f.price, f.airlines, len(f.flights) - 1) for f in sorted(res, key=lambda f: f.price)[:4]])
     except Exception as e:
-        print(f"--- {to} {a}/{c} ERROR {type(e).__name__}: {e}")
+        print("parse error", type(e).__name__, e)
+        i = html.find("ds:1"); print("snippet:", html[i:i+300] if i >= 0 else html[:300])
