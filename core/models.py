@@ -34,3 +34,10 @@ class Config:
     manual_monthly_cap: int
     manual_warn_at: int
     stale_hours: int
+
+
+@dataclass(frozen=True)
+class TPPrice:
+    pair: DatePair
+    price_per_adult: int
+    transfers: int

@@ -1,0 +1,6 @@
+{"success": true, "currency": "krw", "data": [
+ {"origin":"ICN","destination":"FUK","origin_airport":"ICN","destination_airport":"FUK","price":189000,"airline":"7C","flight_number":"1401","departure_at":"2027-01-07T08:00:00+09:00","return_at":"2027-01-10T19:00:00+09:00","transfers":0,"return_transfers":0,"duration":160,"link":"/search/x"},
+ {"origin":"ICN","destination":"FUK","origin_airport":"ICN","destination_airport":"FUK","price":175000,"airline":"LJ","flight_number":"221","departure_at":"2027-01-09T09:00:00+09:00","return_at":"2027-01-12T20:00:00+09:00","transfers":0,"return_transfers":1,"duration":300,"link":"/search/y"},
+ {"origin":"ICN","destination":"FUK","origin_airport":"ICN","destination_airport":"FUK","price":210000,"airline":"KE","flight_number":"787","departure_at":"2027-01-14T10:00:00+09:00","return_at":"2027-01-17T18:00:00+09:00","transfers":0,"return_transfers":0,"duration":160,"link":"/search/z"},
+ {"origin":"ICN","destination":"FUK","origin_airport":"ICN","destination_airport":"FUK","price":150000,"airline":"TW","flight_number":"291","departure_at":"2027-01-20T07:00:00+09:00","return_at":"2027-01-24T21:00:00+09:00","transfers":0,"return_transfers":0,"duration":160,"link":"/search/w"}
+]}
