@@ -32,3 +32,8 @@ def test_fetch_raises_on_unsuccessful_payload():
 def test_fetch_raises_on_http_error():
     with pytest.raises(TPError):
         fetch_month_prices(ROUTE, "ICN", "2027-01", "x", session=FakeSession({}, status=401))
+
+
+def test_parse_skips_items_without_price():
+    payload = {"data": [{"departure_at": "2027-01-07T08:00:00+09:00", "return_at": "2027-01-10T19:00:00+09:00"}] + FIXTURE["data"]}
+    assert len(parse_prices(payload)) == len(FIXTURE["data"])

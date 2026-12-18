@@ -20,10 +20,11 @@ def parse_prices(payload: dict) -> list[TPPrice]:
         try:
             dep = date.fromisoformat(item["departure_at"][:10])
             ret = date.fromisoformat(item["return_at"][:10])
+            price = int(item["price"])
         except (KeyError, TypeError, ValueError):
             continue
         transfers = max(item.get("transfers", 0) or 0, item.get("return_transfers", 0) or 0)
-        out.append(TPPrice(DatePair(dep, ret), int(item["price"]), transfers))
+        out.append(TPPrice(DatePair(dep, ret), price, transfers))
     return out
 
 
