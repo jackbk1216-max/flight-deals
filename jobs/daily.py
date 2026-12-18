@@ -97,7 +97,7 @@ def run(today: date, cfg: Config, tp_fetch, serp_search, data_dir: str, now: dat
     for e in out:
         e["trend"] = _trend(history, e["code"], today, cfg.history_window_days)
 
-    out.sort(key=lambda e: (e.get("status") != "deal", e["total_krw"] is None, e["total_krw"] or 0))
+    out.sort(key=lambda e: (e.get("status") != "deal", e["total_krw"] is None, bool(e.get("estimated")), e["total_krw"] or 0))
     latest = {"updated_at": now.isoformat(timespec="seconds"), "passengers": "성인2·소아2",
               "quota": {"month": month, "auto_used": used}, "routes": out}
     write_latest(latest_path, latest)

@@ -93,3 +93,8 @@ def test_deals_sorted_first(tmp_path):
 def test_api_keys_never_written(tmp_path):
     run(TODAY, CFG, tp_fetch, Serp(fail={"FUK"}), str(tmp_path), NOW)
     assert "SECRETKEY" not in (tmp_path / "latest.json").read_text(encoding="utf-8")
+
+
+def test_estimates_sorted_after_confirmed(tmp_path):
+    latest = run(TODAY, CFG, tp_fetch, Serp(fail={"HKG"}), str(tmp_path), NOW)
+    assert latest["routes"][-1]["code"] == "HKG" and latest["routes"][-1]["estimated"]
