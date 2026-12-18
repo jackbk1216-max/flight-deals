@@ -9,7 +9,8 @@ from urllib.parse import quote
 from core.config import load_config
 from core.dates import date_pairs
 from core.deals import judge
-from core.models import Config
+from core.links import links_for
+from core.models import Config, DatePair
 from core.select import pick_candidate
 from core.serpapi import parse_quotes
 from core.storage import append_history, quota_used, read_history, read_latest, write_latest
@@ -90,6 +91,8 @@ def run(today: date, cfg: Config, tp_fetch, serp_search, data_dir: str, now: dat
             entry["stale_days"] = entry.get("stale_days", 0) + 1
         if entry is None:
             entry = dict(base, total_krw=None, estimated=True, stops=0, status="collecting")
+        entry["links"] = links_for(route, cfg.origin, DatePair(date.fromisoformat(entry["depart"]),
+                                                              date.fromisoformat(entry["return"])))
         out.append(entry)
 
     if new_rows:

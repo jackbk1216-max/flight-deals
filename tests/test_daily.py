@@ -108,3 +108,10 @@ def test_trend_sorted_by_date(tmp_path):
     latest = run(TODAY, CFG, tp_fetch, Serp(), str(tmp_path), NOW)
     dates = [t["date"] for t in routes(latest)["FUK"]["trend"]]
     assert dates == sorted(dates) and dates[-1] == TODAY.isoformat()
+
+
+def test_every_route_has_site_links_matching_dates(tmp_path):
+    latest = run(TODAY, CFG, tp_fetch, Serp(fail={"HKG"}), str(tmp_path), NOW)
+    for r in latest["routes"]:
+        assert [l["label"] for l in r["links"]][0] == "트립닷컴"
+        assert f"ddate={r['depart']}" in r["links"][0]["url"]

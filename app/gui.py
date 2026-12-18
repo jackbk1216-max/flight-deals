@@ -75,7 +75,8 @@ class App(tk.Tk):
         self.tree.pack(fill="x")
         self.tree.bind("<Double-1>", self._open_booking)
         self.tree.bind("<<TreeviewSelect>>", self._draw_trend)
-        ttk.Label(f, text="행을 더블클릭하면 예약 페이지가 열려요. 선택하면 아래에 최근 30일 가격 추이가 보여요.").pack(anchor="w", pady=(6, 4))
+        self.tree.bind("<Button-3>", self._site_menu)
+        ttk.Label(f, text="더블클릭: 구글 플라이트 · 오른쪽 클릭: 트립닷컴/항공사. 선택하면 아래에 최근 30일 가격 추이가 보여요.").pack(anchor="w", pady=(6, 4))
         self.trend_title = ttk.Label(f, text="", style="Big.TLabel")
         self.trend_title.pack(anchor="w")
         self.canvas = tk.Canvas(f, height=200, background="white", highlightthickness=1, highlightbackground="#ddd")
@@ -133,6 +134,18 @@ class App(tk.Tk):
         sel = self.tree.selection()
         if sel and self.rows[sel[0]].get("booking_url", "").startswith("https://"):
             webbrowser.open(self.rows[sel[0]]["booking_url"])
+
+    def _site_menu(self, e) -> None:
+        iid = self.tree.identify_row(e.y)
+        if not iid:
+            return
+        self.tree.selection_set(iid)
+        menu = tk.Menu(self, tearoff=0)
+        menu.add_command(label="구글 플라이트", command=self._open_booking)
+        for link in self.rows[iid].get("links") or []:
+            if link["url"].startswith("https://"):
+                menu.add_command(label=link["label"], command=lambda u=link["url"]: webbrowser.open(u))
+        menu.tk_popup(e.x_root, e.y_root)
 
     def _draw_trend(self, _e=None) -> None:
         c = self.canvas
