@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T10:11:45+09:00",
+ "updated_at": "2026-12-28T10:56:40+09:00",
  "passengers": "성인2·소아2",
  "quota": {
   "month": "2026-12",
-  "auto_used": 60
+  "auto_used": 66
  },
  "routes": [
   {
@@ -20,8 +20,8 @@
    "airline": "진에어",
    "depart_time": "2027-03-04 19:55",
    "arrive_time": "2027-03-05 01:10",
-   "avg_krw": 1876533,
-   "change_pct": -27.6,
+   "avg_krw": 1824800,
+   "change_pct": -25.5,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDR1VNGh4SCjIwMjctMDMtMDdqBwgBEgNHVU1yBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
    "total_krw": 1359200,
    "estimated": false,
@@ -85,6 +85,10 @@
     {
      "date": "2026-12-27",
      "total_krw": 1359200
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1359200
     }
    ]
   },
@@ -102,8 +106,8 @@
    "airline": "홍콩 익스프레스항공",
    "depart_time": "2027-03-04 02:25",
    "arrive_time": "2027-03-04 05:30",
-   "avg_krw": 1303333,
-   "change_pct": -13.1,
+   "avg_krw": 1286320,
+   "change_pct": -11.9,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDSEtHGh4SCjIwMjctMDMtMDdqBwgBEgNIS0dyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
    "total_krw": 1133200,
    "estimated": false,
@@ -167,6 +171,10 @@
     {
      "date": "2026-12-27",
      "total_krw": 1133200
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1133200
     }
    ]
   },
@@ -181,8 +189,8 @@
    "airline": "진에어",
    "depart_time": "2027-03-04 20:40",
    "arrive_time": "2027-03-04 22:25",
-   "avg_krw": 1349078,
-   "change_pct": -8.2,
+   "avg_krw": 1337990,
+   "change_pct": -7.5,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDMtMDdqBwgBEgNLSVhyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
    "total_krw": 1238200,
    "estimated": false,
@@ -246,6 +254,10 @@
     {
      "date": "2026-12-27",
      "total_krw": 1238200
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1238200
     }
    ]
   },
@@ -257,13 +269,13 @@
    "source": "rotation",
    "stale_days": 0,
    "one_stop": null,
-   "airline": "제주항공",
-   "depart_time": "2027-03-04 16:20",
-   "arrive_time": "2027-03-04 17:55",
-   "avg_krw": 1567362,
-   "change_pct": -7.2,
+   "airline": "진에어",
+   "depart_time": "2027-03-04 17:55",
+   "arrive_time": "2027-03-04 19:30",
+   "avg_krw": 1556106,
+   "change_pct": -6.1,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDRlVLGh4SCjIwMjctMDMtMDdqBwgBEgNGVUtyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1454800,
+   "total_krw": 1461400,
    "estimated": false,
    "stops": 0,
    "status": "normal",
@@ -325,6 +337,10 @@
     {
      "date": "2026-12-27",
      "total_krw": 1454800
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1461400
     }
    ]
   },
@@ -339,8 +355,8 @@
    "airline": "이스타항공",
    "depart_time": "2027-03-04 07:15",
    "arrive_time": "2027-03-04 10:10",
-   "avg_krw": 1638339,
-   "change_pct": -5.9,
+   "avg_krw": 1628653,
+   "change_pct": -5.4,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhonEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDTlJUcgcIARIDSE5EGicSCjIwMjctMDMtMDdqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
    "total_krw": 1541480,
    "estimated": false,
@@ -404,6 +420,10 @@
     {
      "date": "2026-12-27",
      "total_krw": 1541480
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1541480
     }
    ]
   },
@@ -421,8 +441,8 @@
    "airline": "진에어",
    "depart_time": "2027-03-04 09:20",
    "arrive_time": "2027-03-04 11:40",
-   "avg_krw": 1986511,
-   "change_pct": -7.4,
+   "avg_krw": 1971840,
+   "change_pct": -6.7,
    "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDT0tBGh4SCjIwMjctMDMtMDdqBwgBEgNPS0FyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
    "total_krw": 1839800,
    "estimated": false,
@@ -485,6 +505,10 @@
     },
     {
      "date": "2026-12-27",
+     "total_krw": 1839800
+    },
+    {
+     "date": "2026-12-28",
      "total_krw": 1839800
     }
    ]
