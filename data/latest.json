@@ -1,205 +1,33 @@
 {
- "updated_at": "2026-12-28T10:56:40+09:00",
+ "updated_at": "2026-12-29T13:07:41+09:00",
  "passengers": "성인2·소아2",
  "quota": {
   "month": "2026-12",
-  "auto_used": 66
+  "auto_used": 72
  },
  "routes": [
   {
-   "code": "GUM",
-   "name": "괌",
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
+   "code": "OSA",
+   "name": "오사카",
+   "depart": "2027-03-13",
+   "return": "2027-03-16",
    "source": "rotation",
    "stale_days": 0,
-   "one_stop": {
-    "total_krw": 3100800,
-    "airline": "필리핀항공"
-   },
+   "one_stop": null,
    "airline": "진에어",
-   "depart_time": "2027-03-04 19:55",
-   "arrive_time": "2027-03-05 01:10",
-   "avg_krw": 1824800,
-   "change_pct": -25.5,
-   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDR1VNGh4SCjIwMjctMDMtMDdqBwgBEgNHVU1yBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1359200,
+   "depart_time": "2027-03-13 20:40",
+   "arrive_time": "2027-03-13 22:25",
+   "avg_krw": 1328918,
+   "change_pct": -18.9,
+   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTEzagcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDMtMTZqBwgBEgNLSVhyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
+   "total_krw": 1077200,
    "estimated": false,
    "stops": 0,
    "status": "deal",
    "links": [
     {
      "label": "트립닷컴",
-     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=gum&ddate=2027-03-04&rdate=2027-03-07&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
-    },
-    {
-     "label": "대한항공",
-     "url": "https://www.koreanair.com/booking/search"
-    },
-    {
-     "label": "진에어",
-     "url": "https://www.jinair.com/booking/index"
-    },
-    {
-     "label": "이스타항공",
-     "url": "https://www.eastarjet.com/"
-    }
-   ],
-   "trend": [
-    {
-     "date": "2026-12-18",
-     "total_krw": 2679400
-    },
-    {
-     "date": "2026-12-19",
-     "total_krw": 1767600
-    },
-    {
-     "date": "2026-12-20",
-     "total_krw": 1821400
-    },
-    {
-     "date": "2026-12-21",
-     "total_krw": 1821400
-    },
-    {
-     "date": "2026-12-22",
-     "total_krw": 1986000
-    },
-    {
-     "date": "2026-12-23",
-     "total_krw": 1820200
-    },
-    {
-     "date": "2026-12-24",
-     "total_krw": 1281600
-    },
-    {
-     "date": "2026-12-25",
-     "total_krw": 1751000
-    },
-    {
-     "date": "2026-12-26",
-     "total_krw": 1960200
-    },
-    {
-     "date": "2026-12-27",
-     "total_krw": 1359200
-    },
-    {
-     "date": "2026-12-28",
-     "total_krw": 1359200
-    }
-   ]
-  },
-  {
-   "code": "HKG",
-   "name": "홍콩",
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
-   "source": "rotation",
-   "stale_days": 0,
-   "one_stop": {
-    "total_krw": 1578600,
-    "airline": "산둥항공"
-   },
-   "airline": "홍콩 익스프레스항공",
-   "depart_time": "2027-03-04 02:25",
-   "arrive_time": "2027-03-04 05:30",
-   "avg_krw": 1286320,
-   "change_pct": -11.9,
-   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDSEtHGh4SCjIwMjctMDMtMDdqBwgBEgNIS0dyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1133200,
-   "estimated": false,
-   "stops": 0,
-   "status": "normal",
-   "links": [
-    {
-     "label": "트립닷컴",
-     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=hkg&ddate=2027-03-04&rdate=2027-03-07&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
-    },
-    {
-     "label": "대한항공",
-     "url": "https://www.koreanair.com/booking/search"
-    },
-    {
-     "label": "진에어",
-     "url": "https://www.jinair.com/booking/index"
-    },
-    {
-     "label": "이스타항공",
-     "url": "https://www.eastarjet.com/"
-    }
-   ],
-   "trend": [
-    {
-     "date": "2026-12-18",
-     "total_krw": 1133200
-    },
-    {
-     "date": "2026-12-19",
-     "total_krw": 1373200
-    },
-    {
-     "date": "2026-12-20",
-     "total_krw": 1226800
-    },
-    {
-     "date": "2026-12-21",
-     "total_krw": 1213200
-    },
-    {
-     "date": "2026-12-22",
-     "total_krw": 1377200
-    },
-    {
-     "date": "2026-12-23",
-     "total_krw": 1617200
-    },
-    {
-     "date": "2026-12-24",
-     "total_krw": 1321200
-    },
-    {
-     "date": "2026-12-25",
-     "total_krw": 1321200
-    },
-    {
-     "date": "2026-12-26",
-     "total_krw": 1146800
-    },
-    {
-     "date": "2026-12-27",
-     "total_krw": 1133200
-    },
-    {
-     "date": "2026-12-28",
-     "total_krw": 1133200
-    }
-   ]
-  },
-  {
-   "code": "OSA",
-   "name": "오사카",
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
-   "source": "rotation",
-   "stale_days": 0,
-   "one_stop": null,
-   "airline": "진에어",
-   "depart_time": "2027-03-04 20:40",
-   "arrive_time": "2027-03-04 22:25",
-   "avg_krw": 1337990,
-   "change_pct": -7.5,
-   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDMtMDdqBwgBEgNLSVhyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1238200,
-   "estimated": false,
-   "stops": 0,
-   "status": "normal",
-   "links": [
-    {
-     "label": "트립닷컴",
-     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-04&rdate=2027-03-07&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
+     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-13&rdate=2027-03-16&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
     },
     {
      "label": "대한항공",
@@ -258,31 +86,212 @@
     {
      "date": "2026-12-28",
      "total_krw": 1238200
+    },
+    {
+     "date": "2026-12-29",
+     "total_krw": 1077200
     }
    ]
   },
   {
-   "code": "FUK",
-   "name": "후쿠오카",
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
+   "code": "GUM",
+   "name": "괌",
+   "depart": "2027-03-13",
+   "return": "2027-03-16",
+   "source": "rotation",
+   "stale_days": 0,
+   "one_stop": {
+    "total_krw": 3100800,
+    "airline": "필리핀항공"
+   },
+   "airline": "진에어",
+   "depart_time": "2027-03-13 23:15",
+   "arrive_time": "2027-03-14 04:30",
+   "avg_krw": 1782473,
+   "change_pct": -28.3,
+   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTEzagcIARIDSUNOcgcIARIDR1VNGh4SCjIwMjctMDMtMTZqBwgBEgNHVU1yBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
+   "total_krw": 1278400,
+   "estimated": false,
+   "stops": 0,
+   "status": "deal",
+   "links": [
+    {
+     "label": "트립닷컴",
+     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=gum&ddate=2027-03-13&rdate=2027-03-16&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
+    },
+    {
+     "label": "대한항공",
+     "url": "https://www.koreanair.com/booking/search"
+    },
+    {
+     "label": "진에어",
+     "url": "https://www.jinair.com/booking/index"
+    },
+    {
+     "label": "이스타항공",
+     "url": "https://www.eastarjet.com/"
+    }
+   ],
+   "trend": [
+    {
+     "date": "2026-12-18",
+     "total_krw": 2679400
+    },
+    {
+     "date": "2026-12-19",
+     "total_krw": 1767600
+    },
+    {
+     "date": "2026-12-20",
+     "total_krw": 1821400
+    },
+    {
+     "date": "2026-12-21",
+     "total_krw": 1821400
+    },
+    {
+     "date": "2026-12-22",
+     "total_krw": 1986000
+    },
+    {
+     "date": "2026-12-23",
+     "total_krw": 1820200
+    },
+    {
+     "date": "2026-12-24",
+     "total_krw": 1281600
+    },
+    {
+     "date": "2026-12-25",
+     "total_krw": 1751000
+    },
+    {
+     "date": "2026-12-26",
+     "total_krw": 1960200
+    },
+    {
+     "date": "2026-12-27",
+     "total_krw": 1359200
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1359200
+    },
+    {
+     "date": "2026-12-29",
+     "total_krw": 1278400
+    }
+   ]
+  },
+  {
+   "code": "HKG",
+   "name": "홍콩",
+   "depart": "2027-03-13",
+   "return": "2027-03-16",
    "source": "rotation",
    "stale_days": 0,
    "one_stop": null,
-   "airline": "진에어",
-   "depart_time": "2027-03-04 17:55",
-   "arrive_time": "2027-03-04 19:30",
-   "avg_krw": 1556106,
-   "change_pct": -6.1,
-   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDRlVLGh4SCjIwMjctMDMtMDdqBwgBEgNGVUtyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1461400,
+   "airline": "홍콩 익스프레스항공",
+   "depart_time": "2027-03-13 02:25",
+   "arrive_time": "2027-03-13 05:30",
+   "avg_krw": 1272400,
+   "change_pct": -10.9,
+   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTEzagcIARIDSUNOcgcIARIDSEtHGh4SCjIwMjctMDMtMTZqBwgBEgNIS0dyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
+   "total_krw": 1133200,
    "estimated": false,
    "stops": 0,
    "status": "normal",
    "links": [
     {
      "label": "트립닷컴",
-     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-04&rdate=2027-03-07&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
+     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=hkg&ddate=2027-03-13&rdate=2027-03-16&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
+    },
+    {
+     "label": "대한항공",
+     "url": "https://www.koreanair.com/booking/search"
+    },
+    {
+     "label": "진에어",
+     "url": "https://www.jinair.com/booking/index"
+    },
+    {
+     "label": "이스타항공",
+     "url": "https://www.eastarjet.com/"
+    }
+   ],
+   "trend": [
+    {
+     "date": "2026-12-18",
+     "total_krw": 1133200
+    },
+    {
+     "date": "2026-12-19",
+     "total_krw": 1373200
+    },
+    {
+     "date": "2026-12-20",
+     "total_krw": 1226800
+    },
+    {
+     "date": "2026-12-21",
+     "total_krw": 1213200
+    },
+    {
+     "date": "2026-12-22",
+     "total_krw": 1377200
+    },
+    {
+     "date": "2026-12-23",
+     "total_krw": 1617200
+    },
+    {
+     "date": "2026-12-24",
+     "total_krw": 1321200
+    },
+    {
+     "date": "2026-12-25",
+     "total_krw": 1321200
+    },
+    {
+     "date": "2026-12-26",
+     "total_krw": 1146800
+    },
+    {
+     "date": "2026-12-27",
+     "total_krw": 1133200
+    },
+    {
+     "date": "2026-12-28",
+     "total_krw": 1133200
+    },
+    {
+     "date": "2026-12-29",
+     "total_krw": 1133200
+    }
+   ]
+  },
+  {
+   "code": "FUK",
+   "name": "후쿠오카",
+   "depart": "2027-03-13",
+   "return": "2027-03-16",
+   "source": "rotation",
+   "stale_days": 0,
+   "one_stop": null,
+   "airline": "이스타항공",
+   "depart_time": "2027-03-13 18:15",
+   "arrive_time": "2027-03-13 19:35",
+   "avg_krw": 1547496,
+   "change_pct": -12.9,
+   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAzLTEzagcIARIDSUNOcgcIARIDRlVLGh4SCjIwMjctMDMtMTZqBwgBEgNGVUtyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
+   "total_krw": 1347960,
+   "estimated": false,
+   "stops": 0,
+   "status": "normal",
+   "links": [
+    {
+     "label": "트립닷컴",
+     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-13&rdate=2027-03-16&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
     },
     {
      "label": "대한항공",
@@ -341,31 +350,35 @@
     {
      "date": "2026-12-28",
      "total_krw": 1461400
+    },
+    {
+     "date": "2026-12-29",
+     "total_krw": 1347960
     }
    ]
   },
   {
    "code": "TYO",
    "name": "도쿄",
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
+   "depart": "2027-03-13",
+   "return": "2027-03-16",
    "source": "rotation",
    "stale_days": 0,
    "one_stop": null,
    "airline": "이스타항공",
-   "depart_time": "2027-03-04 07:15",
-   "arrive_time": "2027-03-04 10:10",
-   "avg_krw": 1628653,
-   "change_pct": -5.4,
-   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhonEgoyMDI3LTAzLTA0agcIARIDSUNOcgcIARIDTlJUcgcIARIDSE5EGicSCjIwMjctMDMtMDdqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
-   "total_krw": 1541480,
+   "depart_time": "2027-03-13 07:15",
+   "arrive_time": "2027-03-13 10:10",
+   "avg_krw": 1620728,
+   "change_pct": -9.9,
+   "booking_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhonEgoyMDI3LTAzLTEzagcIARIDSUNOcgcIARIDTlJUcgcIARIDSE5EGicSCjIwMjctMDMtMTZqBwgBEgNOUlRqBwgBEgNITkRyBwgBEgNJQ05AAUABQAJAAkgBcAGYAQE&tfu=EgIIAQ",
+   "total_krw": 1460008,
    "estimated": false,
    "stops": 0,
    "status": "normal",
    "links": [
     {
      "label": "트립닷컴",
-     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tyo&ddate=2027-03-04&rdate=2027-03-07&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
+     "url": "https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tyo&ddate=2027-03-13&rdate=2027-03-16&triptype=rt&class=y&quantity=2&childqty=2&infantqty=0&locale=ko-KR&curr=KRW"
     },
     {
      "label": "대한항공",
@@ -424,6 +437,10 @@
     {
      "date": "2026-12-28",
      "total_krw": 1541480
+    },
+    {
+     "date": "2026-12-29",
+     "total_krw": 1460008
     }
    ]
   },
@@ -433,7 +450,7 @@
    "depart": "2027-03-04",
    "return": "2027-03-07",
    "source": "rotation",
-   "stale_days": 0,
+   "stale_days": 1,
    "one_stop": {
     "total_krw": 2221200,
     "airline": "캐세이패시픽항공"
